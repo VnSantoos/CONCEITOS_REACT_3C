@@ -2,16 +2,20 @@ import { useState } from 'react'
 import './App.css'
 
 function App() {
-  const [carro, setCarro] = useState('BMW')
+  const [tela, setTela] = useState('login')
 
- function trocarDeCarro() {
-  setCarro("skyline_r34")
+ function trocarDeTela(pagina) {
+ setTela(pagina)
+}
+
+const renderizar = () => {
+  
 }
 
   return (
     <>
-    <h1>{carro}</h1>
-    <button onClick={trocarDeCarro}>trocar de carro</button>
+    <button onClick={trocarDeTela('cadastro')}>Cdastro</button>
+    <button onClick={trocarDeTela('login')}>Cdastro</button>
     </>
   )
 }
